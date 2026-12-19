@@ -3,14 +3,14 @@
 
 package:
   name: r-c4r-calibrator
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url: https://github.com/SantanderMetGroup/calibratoR/archive/refs/tags/v{{ version }}.tar.gz
   sha256: 426e973c84d679d4064a6ec57d4bb60ba97fdb45a21b6b758b1be7935b8178bf
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
